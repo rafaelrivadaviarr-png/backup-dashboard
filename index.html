@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard Backups — Gdel</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:#0d1117;color:#e6edf3;min-height:100vh;padding:24px}
+  h1{font-size:22px;font-weight:700;margin-bottom:4px}
+  .sub{color:#8b949e;font-size:13px;margin-bottom:24px}
+  .cards{display:flex;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+  .card{background:#161b22;border:1px solid #21262d;border-radius:10px;padding:16px 22px;min-width:120px}
+  .card .num{font-size:32px;font-weight:700}
+  .card .lbl{font-size:12px;color:#8b949e;margin-top:2px}
+  .card.tot .num{color:#79c0ff}.card.ok .num{color:#3fb950}
+  .card.warn .num{color:#d29922}.card.err .num{color:#f85149}
+  .card.sem .num{color:#8b949e}
+  table{width:100%;border-collapse:collapse;background:#161b22;border-radius:10px;overflow:hidden;border:1px solid #21262d}
+  th{background:#1c2128;padding:10px 16px;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:#8b949e;border-bottom:1px solid #21262d}
+  td{padding:11px 16px;font-size:13px;border-bottom:1px solid #21262d}
+  tr:last-child td{border-bottom:none}
+  tr:hover td{background:#1c2128}
+  .badge{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:600}
+  .tipo{font-size:11px;color:#8b949e;background:#21262d;padding:2px 8px;border-radius:4px;font-family:monospace}
+  .det{color:#8b949e;font-size:12px}
+  .dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:6px}
+  .dot.ok{background:#3fb950;box-shadow:0 0 6px #3fb95066}
+  .dot.warn{background:#d29922}
+  .dot.err{background:#f85149;box-shadow:0 0 6px #f8514966;animation:blink 1s infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+  .footer{margin-top:16px;font-size:11px;color:#484f58;display:flex;justify-content:space-between;align-items:center}
+  .btn{padding:7px 16px;background:#238636;border:1px solid #2ea043;color:#fff;border-radius:6px;font-size:12px;cursor:pointer;font-family:inherit}
+  .btn:hover{background:#2ea043}
+  ::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:#30363d;border-radius:2px}
+</style>
+</head>
+<body>
+<h1>📦 Dashboard de Backups</h1>
+<p class="sub">backup@gdel.com.br — Atualizado em 04/03/2026 19:30 &nbsp;·&nbsp; <a href="https://github.com/rafaelrivadaviarr-png/backup-dashboard" style="color:#388bfd;text-decoration:none">GitHub</a></p>
+<div class="cards">
+  <div class="card tot"><div class="num">6</div><div class="lbl">Monitorados</div></div>
+  <div class="card ok"><div class="num">4</div><div class="lbl">✅ Success</div></div>
+  <div class="card warn"><div class="num">0</div><div class="lbl">⚠️ Warning</div></div>
+  <div class="card err"><div class="num">0</div><div class="lbl">❌ Error</div></div>
+  <div class="card sem"><div class="num">8</div><div class="lbl">— Sem dados</div></div>
+</div>
+<table>
+  <thead><tr><th>Cliente</th><th>Status</th><th>Tipo</th><th>Último backup</th><th>Detalhes</th></tr></thead>
+  <tbody>
+        <tr>
+          <td><strong><span class="dot "></span>ERBA</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">❓ Desconhecido</span></td>
+          <td><span class="tipo">Veeam</span></td>
+          <td>04/03/2026 22:00</td>
+          <td class="det"></td>
+        </tr>
+        <tr>
+          <td><strong><span class="dot "></span>AVANTE</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">❓ Desconhecido</span></td>
+          <td><span class="tipo">Desconhecido</span></td>
+          <td>04/03/2026 15:00</td>
+          <td class="det"></td>
+        </tr>
+        <tr>
+          <td><strong><span class="dot ok"></span>MGTM</strong></td>
+          <td><span class="badge" style="color:#3fb950;background:#1a3a1a;border:1px solid #2ea04333">✅ Success</span></td>
+          <td><span class="tipo">Veeam</span></td>
+          <td>04/03/2026 18:58</td>
+          <td class="det"></td>
+        </tr>
+        <tr>
+          <td><strong><span class="dot ok"></span>CMC</strong></td>
+          <td><span class="badge" style="color:#3fb950;background:#1a3a1a;border:1px solid #2ea04333">✅ Success</span></td>
+          <td><span class="tipo">Veeam</span></td>
+          <td>04/03/2026 18:37</td>
+          <td class="det"></td>
+        </tr>
+        <tr>
+          <td><strong><span class="dot ok"></span>BRASIL HIDRAULICA</strong></td>
+          <td><span class="badge" style="color:#3fb950;background:#1a3a1a;border:1px solid #2ea04333">✅ Success</span></td>
+          <td><span class="tipo">Veeam</span></td>
+          <td>04/03/2026 16:14</td>
+          <td class="det"></td>
+        </tr>
+        <tr>
+          <td><strong><span class="dot ok"></span>ICEBERG</strong></td>
+          <td><span class="badge" style="color:#3fb950;background:#1a3a1a;border:1px solid #2ea04333">✅ Success</span></td>
+          <td><span class="tipo">Veeam</span></td>
+          <td>04/03/2026 11:20</td>
+          <td class="det"></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>AGILIZAR</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>CRV</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>GPINHEIRO</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>HPC</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>KEPLER</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>PAGSIMPLES</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>PREPARACAO</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr>
+        <tr style="opacity:0.4">
+          <td><strong>VGUARD</strong></td>
+          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
+          <td>—</td><td>—</td><td></td>
+        </tr></tbody>
+</table>
+<div class="footer">
+  <span>Gdel TI Expert BR</span>
+  <span style="color:#484f58">Próxima atualização: automática via agendamento</span>
+</div>
+</body>
+</html>
