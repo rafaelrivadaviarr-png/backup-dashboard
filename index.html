@@ -30,29 +30,34 @@
   .dot.err{background:#f85149;box-shadow:0 0 6px #f8514966;animation:blink 1s infinite}
   @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
   .footer{margin-top:16px;font-size:11px;color:#484f58;display:flex;justify-content:space-between;align-items:center}
-  .btn{padding:7px 16px;background:#238636;border:1px solid #2ea043;color:#fff;border-radius:6px;font-size:12px;cursor:pointer;font-family:inherit}
-  .btn:hover{background:#2ea043}
   ::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:#30363d;border-radius:2px}
 </style>
 </head>
 <body>
 <h1>📦 Dashboard de Backups</h1>
-<p class="sub">backup@gdel.com.br — Atualizado em 04/03/2026 19:30 &nbsp;·&nbsp; <a href="https://github.com/rafaelrivadaviarr-png/backup-dashboard" style="color:#388bfd;text-decoration:none">GitHub</a></p>
+<p class="sub">backup@gdel.com.br — Atualizado em 04/03/2026 20:45 &nbsp;·&nbsp; <a href="https://github.com/rafaelrivadaviarr-png/backup-dashboard" style="color:#388bfd;text-decoration:none">GitHub</a></p>
 <div class="cards">
-  <div class="card tot"><div class="num">6</div><div class="lbl">Monitorados</div></div>
+  <div class="card tot"><div class="num">7</div><div class="lbl">Monitorados</div></div>
   <div class="card ok"><div class="num">4</div><div class="lbl">✅ Success</div></div>
   <div class="card warn"><div class="num">0</div><div class="lbl">⚠️ Warning</div></div>
-  <div class="card err"><div class="num">0</div><div class="lbl">❌ Error</div></div>
-  <div class="card sem"><div class="num">8</div><div class="lbl">— Sem dados</div></div>
+  <div class="card err"><div class="num">1</div><div class="lbl">❌ Error</div></div>
+  <div class="card sem"><div class="num">7</div><div class="lbl">— Sem dados</div></div>
 </div>
 <table>
   <thead><tr><th>Cliente</th><th>Status</th><th>Tipo</th><th>Último backup</th><th>Detalhes</th></tr></thead>
   <tbody>
         <tr>
+          <td><strong><span class="dot err"></span>HPC</strong></td>
+          <td><span class="badge" style="color:#f85149;background:#2d1b1b;border:1px solid #f8514933">❌ Error</span></td>
+          <td><span class="tipo">QNAP HBS</span></td>
+          <td>18/02/2025 01:10</td>
+          <td class="det">HPC-NAS<br/>Gravidade: — HPC BACKUP NUVEM GDEL</td>
+        </tr>
+        <tr>
           <td><strong><span class="dot "></span>ERBA</strong></td>
           <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">❓ Desconhecido</span></td>
           <td><span class="tipo">Veeam</span></td>
-          <td>04/03/2026 22:00</td>
+          <td>04/03/2026 22:45</td>
           <td class="det"></td>
         </tr>
         <tr>
@@ -106,11 +111,6 @@
           <td>—</td><td>—</td><td></td>
         </tr>
         <tr style="opacity:0.4">
-          <td><strong>HPC</strong></td>
-          <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
-          <td>—</td><td>—</td><td></td>
-        </tr>
-        <tr style="opacity:0.4">
           <td><strong>KEPLER</strong></td>
           <td><span class="badge" style="color:#8b949e;background:#1c2128;border:1px solid #30363d">— Sem dados</span></td>
           <td>—</td><td>—</td><td></td>
@@ -133,7 +133,7 @@
 </table>
 <div class="footer">
   <span>Gdel TI Expert BR</span>
-  <span style="color:#484f58">Próxima atualização: automática via agendamento</span>
+  <span>Próxima atualização: automática via agendamento</span>
 </div>
 </body>
 </html>
